@@ -1,0 +1,14 @@
+# Haftalık özet — 30 Kasım 2026
+- Uzun 1: Ayasofya'nın altındaki 420 m'lik tünel ağı — "Ayasofya'nın altında 1500 yıldır kimsenin yürümediği bir cadde olabilir."
+- Uzun 2: İskenderiye'de Ptolemaios dönemi temel ve tüneller — "Büyük İskender'in kayıp mezarına giden yol bu taşların altında mı?" (bağ henüz olasılık)
+- Uzun 3: Hattuşa'nın çöküşü ve ağaç halkalarındaki kuraklık — "Bir imparatorluğun sonunu ağaç halkaları yazmış."
+- Short 1: Arsameia'daki 158 m'lik merdivenli tünel — "Nemrut'un yanında 158 metre karanlığa inen bir merdiven var."
+- Short 2: Kapadokya'da mantar kayanın tepesindeki mezar — "Biri mezarını 5 metrelik bir mantar kayanın tepesine oydurmuş."
+- Short 3: Westminster'daki Roma lahdi — "Bu Roma lahdinde yatan adam Romalı değil."
+- Short 4: Stonehenge'in Sunak Taşı — "Stonehenge'in kalbindeki 6 tonluk taş nereden geldi? Kimse bilmiyor."
+- Short 5: Gribshunden batığında zincir zırh — "Bir kralın batık gemisinden 530 yıllık bir zırh çıktı."
+- Short 6: James Webb'in neredeyse saf galaksisi LAP1-B — "Bu galaksi evrenin ilk yıldızlarının izini taşıyor olabilir."
+- Short 7: Tau Taurid ateş topu — "Gece bir anda dolunay kadar aydınlandı ve 1300 kişi aynı şeyi gördü."
+- Aksiyon 1: Konuları YouTube Studio'nun yeni Research sekmesiyle (outlier skoru, "Watched by my viewers") seç ve doğrula.
+- Aksiyon 2: Short'ları oylamalı seri yap (son 5 sn: "sıradakini sen seç") — TR bilgi Shorts'ları izlenme alıyor ama abone tutamıyor.
+- Risk: Kasım'da AI kanallara yeni askıya alma dalgası, 1.10'dan beri az değiştirilmiş Short'ların erişimi düşük, 1 Şub 2027'de YPP eşiği zorlaşıyor — uzundan kesilen her Short'a yeni kanca/anlatım şart.
