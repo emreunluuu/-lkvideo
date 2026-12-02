@@ -235,6 +235,21 @@ def paper(seed=0):
     return np.stack([x * .9, x], 1)
 
 
+def scrape(seed=0):
+    """Taş sürtünmesi: kumlu, alçak gürültü."""
+    r = np.random.default_rng(seed); n = int(1.1 * SR); t = np.arange(n) / SR
+    x = filt(r.standard_normal(n), "bandpass", [90, 700]) * (.6 + .4 * np.sin(2 * np.pi * 7 * t) ** 2)
+    x *= np.minimum(1, t / .15) * np.exp(-t * 1.6)
+    return np.stack([x, x * .9], 1)
+
+
+def splash(seed=0):
+    """Su dökülmesi."""
+    r = np.random.default_rng(seed); n = int(.9 * SR); t = np.arange(n) / SR
+    x = filt(r.standard_normal(n), "bandpass", [600, 6000]) * np.exp(-t * 3.5) * (1 + .6 * np.sin(2 * np.pi * 31 * t))
+    return np.stack([x * .8, x], 1)
+
+
 def drone(T, root, rnd):
     """Alçak uzay drone'u: sub + yavaş dalgalanan beşli + filtreli gürültü."""
     n = int(T * SR); t = np.arange(n) / SR
@@ -287,6 +302,7 @@ def build_mix(S, scenes, total, voice_clips, out_wav):
             place(sfx, whoosh(.4, seed=k + 50) * .5, sc["start"] + (2.2 if sc.get("title") else .25), db(-20), pan=-.6)
         for j, h in enumerate(sc.get("hits", [])):
             fx = {"tick": (tick, -6), "stamp": (stamp_sfx, -7), "paper": (paper, -14), "impact": (impact, -6),
+                  "scrape": (scrape, -10), "splash": (splash, -12),
                   "whoosh": (lambda s_: whoosh(.6, seed=s_), -12)}.get(h.get("sfx"))
             if fx:
                 place(sfx, fx[0](k * 10 + j), sc["start"] + h.get("t", 0), db(fx[1]))

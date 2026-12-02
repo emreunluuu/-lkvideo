@@ -40,7 +40,7 @@ def resolve_u(obj, dur):
     for k, v in obj.items():
         if k in ("tu", "u") and isinstance(v, (int, float)):
             out["t"] = round(v * dur, 3)
-        elif k in ("stampAtU", "closeAtU") and isinstance(v, (int, float)):
+        elif k in ("stampAtU", "closeAtU", "outU") and isinstance(v, (int, float)):
             out[k[:-1]] = round(v * dur, 3)
         elif k == "dropsU":
             out["drops"] = resolve_u(v, dur)
@@ -129,7 +129,17 @@ def main():
         dur = round(lead + vd + tail_n, 3)
         ws = word_times(sc["narration"], t + lead, vd)
         words += ws
-        scenes.append({**resolve_u({k: v for k, v in sc.items() if k != "narration"}, dur), "start": round(t, 3), "dur": dur})
+        scd = resolve_u({k: v for k, v in sc.items() if k != "narration"}, dur)
+        for el in scd.get("ov", []):          # gerçek görseller: yerel dosya -> data: URI (tuval kirlenmesin)
+            if el.get("img") and not str(el["img"]).startswith("data:"):
+                ip = (script_dir / el["img"]).resolve()
+                if ip.exists():
+                    import base64, mimetypes
+                    mt = mimetypes.guess_type(str(ip))[0] or "image/jpeg"
+                    el["img"] = f"data:{mt};base64," + base64.b64encode(ip.read_bytes()).decode()
+                else:
+                    print(f"  UYARI: görsel yok: {el['img']}"); el.pop("img")
+        scenes.append({**scd, "start": round(t, 3), "dur": dur})
         t += dur
     total = round(t, 3)
     chs = chunks(words)
@@ -137,7 +147,8 @@ def main():
 
     data = {"width": W, "height": H, "fps": 30, "scale3d": 0.75 if not a.draft else 1.0, "seed": S.get("seed", 1),
             "accent": S.get("accent"), "grade": S.get("grade", {}), "title": S["title"], "thumbText": S.get("thumbText"),
-            "scenes": scenes, "chunks": chs, "total": total, "style": S.get("style")}
+            "scenes": scenes, "chunks": chs, "total": total, "style": S.get("style"),
+            "toon": S.get("toon", 0), "accent2": S.get("accent2"), "font": S.get("font")}
     (out / "timeline.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # 2) Kontrol kareleri + kapak
