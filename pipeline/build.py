@@ -145,7 +145,7 @@ def main():
     chs = chunks(words)
     print(f"Toplam süre: {total:.1f} sn, {len(scenes)} sahne")
 
-    data = {"width": W, "height": H, "fps": 30, "scale3d": 0.75 if not a.draft else 1.0, "seed": S.get("seed", 1),
+    data = {"width": W, "height": H, "fps": 30, "scale3d": (1.0 if S.get("quality") == "high" else 0.75) if not a.draft else 1.0, "seed": S.get("seed", 1),
             "accent": S.get("accent"), "grade": S.get("grade", {}), "title": S["title"], "thumbText": S.get("thumbText"),
             "scenes": scenes, "chunks": chs, "total": total, "style": S.get("style"),
             "toon": S.get("toon", 0), "accent2": S.get("accent2"), "font": S.get("font")}
