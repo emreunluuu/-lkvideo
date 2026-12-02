@@ -120,11 +120,11 @@
         },
         {
           "type": "b_big",
-          "text": "1,9 dakikada 1 blok",
-          "accent": "1,9 dakikada",
+          "text": "yaklaşık 2 dakikada 1 blok",
+          "accent": "2 dakikada",
           "tu": 0.66,
           "y": 0.29,
-          "size": 0.095
+          "size": 0.085
         },
         {
           "type": "b_clock",
@@ -201,12 +201,44 @@
       "ov": [
         {
           "type": "b_split",
-          "img": "img/djehutihotep_kirp.jpg",
-          "tag": "mezar resmi · MÖ 19. yüzyıl",
-          "caption": "Heykel kızakla taşınıyor, önde kuma su dökülüyor",
-          "credit": "Çizim: Percy E. Newberry, 1895 · kamu malı (Wikimedia Commons)",
-          "tu": 0.14,
-          "outU": 0.56
+          "fill": true,
+          "img": "img/djehutihotep_belge.jpg",
+          "tag": "gerçek belge · mezar resmi · MÖ 19. yüzyıl",
+          "caption": "Dev heykel kızakla taşınıyor",
+          "capSize": 0.05,
+          "credit": "Djehutihotep mezarı, çizim: Percy E. Newberry, 1895 · kamu malı (Wikimedia Commons)",
+          "tu": 0.1,
+          "outU": 0.58,
+          "notes": [
+            {
+              "x": 0.26,
+              "y": 0.42,
+              "text": "dev heykel",
+              "lx": 0.24,
+              "ly": 0.33
+            },
+            {
+              "x": 0.33,
+              "y": 0.88,
+              "text": "kızak",
+              "lx": 0.2,
+              "ly": 0.78
+            },
+            {
+              "x": 0.575,
+              "y": 0.71,
+              "text": "kuma su döken işçi",
+              "lx": 0.56,
+              "ly": 0.55
+            },
+            {
+              "x": 0.84,
+              "y": 0.56,
+              "text": "ip çeken işçiler",
+              "lx": 0.78,
+              "ly": 0.42
+            }
+          ]
         },
         {
           "type": "b_kicker",

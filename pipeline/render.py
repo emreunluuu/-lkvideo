@@ -22,7 +22,7 @@ async def _open(p, data):
     page.on("console", lambda m: print("[chrome]", m.text) if m.type == "error" else None)
     await page.add_init_script(f"window.__DATA = {json.dumps(data, ensure_ascii=False)};")
     await page.goto(ENGINE.as_uri())
-    for _ in range(600):
+    for _ in range(4000):   # ağır sahnelerde motorun hazırlanması uzun sürebilir
         st = await page.evaluate("[window.__ready||false, window.__error||null, window.__fontOK]")
         if st[1]:
             raise RuntimeError("Motor hatası:\n" + st[1])
