@@ -304,7 +304,7 @@ const LIGO_DET=[{p:[-12,14],dx:1,dz:-1,h:16},{p:[10,-40],dx:-1,dz:-1,h:22}];
 
 
 /* ---- Mısır yardımcıları ---- */
-const SAND_ENV=(o={})=>({zenith:'#2f63ad',horizon:'#f0b06c',ground:'#c9995c',sunDir:[-.75,.24,-.55],sunCol:[1,.76,.5],sunInt:2.1,sunSize:.035,stars:0,
+const SAND_ENV=(o={})=>({zenith:'#2f63ad',horizon:'#f0b06c',ground:'#c9995c',sunDir:[-.75,.24,-.55],sunCol:[1,.76,.5],sunInt:2.1,sunSize:.0001,stars:0,
   skyAmb:[.2,.24,.36],gndAmb:[.2,.14,.08],fog:'#e7b98a',fogD:.0005,win:[0,0,0],winI:0,winD:0,water:'#1d5f86',wave:.45,rim:[.5,.3,.15],exposure:.92,...o});
 const LIME=C('#e3cfa4'),LIME2=C('#cdb489'),SANDC=C('#d9b27a'),SKIN=C('#7a4a2c'),LINEN=C('#f1ead8'),MUD=C('#8a5a3a');
 function figure(g,x,y,z,s=1,pose=0){g.cyl(x,y,z,.22*s,.2*s,.75*s,8,LINEN,0);g.cyl(x,y+.75*s,z,.2*s,.17*s,.55*s,8,SKIN,0);
