@@ -45,8 +45,17 @@
           "to": 2300000,
           "t": 0.0,
           "dur": 1.3,
-          "y": 0.275,
-          "sub": "taş · vinç yok"
+          "y": 0.27,
+          "note": "tahmini",
+          "sub": "taş blok"
+        },
+        {
+          "type": "b_line",
+          "text": "vinç yok · demir alet yok",
+          "accent": "yok",
+          "tu": 0.5,
+          "y": 0.37,
+          "size": 0.042
         }
       ],
       "hits": [
@@ -74,36 +83,52 @@
         },
         {
           "type": "b_big",
-          "text": "~20 yıl",
+          "text": "20 yıl",
           "accent": "20",
-          "tu": 0.05,
+          "tu": 0.04,
           "outU": 0.3,
-          "y": 0.275,
+          "y": 0.28,
           "size": 0.16
+        },
+        {
+          "type": "b_line",
+          "text": "2.300.000 taş ÷ 7.300 gün",
+          "accent": "÷",
+          "tu": 0.3,
+          "outU": 0.62,
+          "y": 0.205,
+          "size": 0.044
         },
         {
           "type": "b_counter",
           "from": 0,
           "to": 315,
-          "prefix": "~",
-          "tu": 0.3,
+          "tu": 0.32,
           "outU": 0.62,
           "dur": 0.9,
-          "y": 0.275,
+          "y": 0.3,
           "sub": "taş / gün"
         },
         {
-          "type": "b_clock",
+          "type": "b_line",
+          "text": "10 saat = 600 dakika",
+          "accent": "600",
           "tu": 0.62,
-          "y": 0.42
+          "y": 0.205,
+          "size": 0.044
         },
         {
           "type": "b_big",
-          "text": "her ~2 dakikada 1 blok",
-          "accent": "~2 dakikada",
-          "tu": 0.62,
-          "y": 0.275,
-          "size": 0.085
+          "text": "1,9 dakikada 1 blok",
+          "accent": "1,9 dakikada",
+          "tu": 0.66,
+          "y": 0.29,
+          "size": 0.095
+        },
+        {
+          "type": "b_clock",
+          "tu": 0.66,
+          "y": 0.41
         }
       ],
       "hits": [
@@ -142,6 +167,14 @@
           "tu": 0.55,
           "y": 0.29,
           "size": 0.1
+        },
+        {
+          "type": "b_line",
+          "text": "Merer'in papirüsü",
+          "accent": "Merer",
+          "tu": 0.78,
+          "y": 0.345,
+          "size": 0.042
         }
       ],
       "hits": [
@@ -158,29 +191,30 @@
       "trans": "whip",
       "ov": [
         {
+          "type": "b_split",
+          "img": "img/djehutihotep_kirp.jpg",
+          "tag": "mezar resmi · MÖ 19. yüzyıl",
+          "caption": "Heykel kızakla taşınıyor, önde kuma su dökülüyor",
+          "credit": "Çizim: Percy E. Newberry, 1895 · kamu malı (Wikimedia Commons)",
+          "tu": 0.14,
+          "outU": 0.56
+        },
+        {
           "type": "b_kicker",
           "text": "ıslak kum",
-          "tu": 0.02
+          "tu": 0.02,
+          "outU": 0.14
         },
         {
-          "type": "b_photo",
-          "img": "img/djehutihotep_kirp.jpg",
-          "tag": "mezar resmi · MÖ ~1900",
-          "caption": "Heykel kızakla taşınıyor, önde su dökülüyor",
-          "credit": "Çizim: Percy E. Newberry, 1895 · kamu malı (Wikimedia Commons)",
-          "tu": 0.12,
-          "outU": 0.55,
-          "y": 0.35,
-          "w": 0.62,
-          "rot": 0.03
-        },
-        {
-          "type": "b_big",
-          "text": "~%50 daha az kuvvet",
-          "accent": "~%50",
-          "tu": 0.6,
-          "y": 0.275,
-          "size": 0.1
+          "type": "b_counter",
+          "from": 0,
+          "to": 50,
+          "prefix": "%",
+          "tu": 0.62,
+          "dur": 0.9,
+          "y": 0.29,
+          "note": "deney · 2014 · yaklaşık",
+          "sub": "daha az çekme kuvveti"
         }
       ],
       "hits": [
@@ -266,23 +300,27 @@
           "text": "köle değil",
           "accent": "değil",
           "tu": 0.03,
-          "outU": 0.62,
-          "y": 0.275,
+          "outU": 0.42,
+          "y": 0.27,
           "size": 0.15
         },
         {
-          "type": "b_kicker",
-          "text": "işçi mezarları · 1990",
-          "tu": 0.62,
-          "y": 0.17
+          "type": "b_line",
+          "text": "ekmek + bira tayını",
+          "accent": "ekmek + bira",
+          "tu": 0.2,
+          "outU": 0.42,
+          "y": 0.355,
+          "size": 0.044
         },
         {
-          "type": "b_big",
-          "text": "ekmek + bira",
-          "accent": "+",
-          "tu": 0.62,
-          "y": 0.275,
-          "size": 0.12
+          "type": "b_split",
+          "img": "img/tombs.jpg",
+          "tag": "işçi mezarları · Gize",
+          "caption": "Piramit işçilerinin mezarları",
+          "credit": "Fotoğraf: Ahmed Yousry Mahfouz, CC BY-SA 4.0 (Wikimedia Commons)",
+          "tu": 0.45,
+          "outU": 1.2
         }
       ],
       "hits": [
@@ -298,27 +336,25 @@
       "cam": "heroEnd",
       "ov": [
         {
-          "type": "b_photo",
+          "type": "b_split",
           "img": "img/giza.jpg",
-          "tag": "bugün",
-          "caption": "Büyük Piramit, Gize",
+          "tag": "bugün · Gize",
+          "caption": "Büyük Piramit",
           "credit": "Fotoğraf: Wikimedia Commons, CC0 (kamu malı)",
           "tu": 0.0,
-          "outU": 0.42,
-          "y": 0.34,
-          "w": 0.66
+          "outU": 0.42
         },
         {
           "type": "b_kicker",
           "text": "sence nasıl?",
-          "tu": 0.45,
+          "tu": 0.48,
           "y": 0.2
         },
         {
           "type": "b_choice",
           "a": "dış rampa",
           "b": "iç rampa",
-          "tu": 0.5,
+          "tu": 0.52,
           "y": 0.38
         }
       ],
@@ -333,7 +369,7 @@
   ],
   "meta": {
     "youtube_title": "Piramitler Nasıl Yapıldı? 2,3 Milyon Taşın Sırrı 🔺",
-    "description": "Piramitler nasıl yapıldı? Büyük Gize Piramidi'nin 2,3 milyon taşı, Merer'in papirüsü, ıslak kum hilesi ve rampa teorileri 50 saniyede.\n\nSence son taş nasıl kondu? 1: dış rampa, 2: iç rampa. Yorumlara yaz!\n\nKaynaklar: Britannica (Great Pyramid of Giza), Amsterdam Üniversitesi 2014 ıslak kum çalışması (Physical Review Letters), Diary of Merer, Smithsonian.\nGörseller kodla üretilmiş 3D animasyondur; gerçek görseller Wikimedia Commons'tan:\n- Djehutihotep II heykelinin taşınması, çizim: Percy E. Newberry (1895), kamu malı: https://commons.wikimedia.org/wiki/File:Transportation_of_statue_of_Djehutihotep_II.jpg\n- Büyük Piramit fotoğrafı, CC0: https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793885004).jpg\n Seslendirme yapay zekâ sesidir.",
+    "description": "Piramitler nasıl yapıldı? Büyük Gize Piramidi'nin 2,3 milyon taşı, Merer'in papirüsü, ıslak kum hilesi ve rampa teorileri 50 saniyede.\n\nSence son taş nasıl kondu? 1: dış rampa, 2: iç rampa. Yorumlara yaz!\n\nKaynaklar: Britannica (Great Pyramid of Giza), Amsterdam Üniversitesi 2014 ıslak kum çalışması (Physical Review Letters), Diary of Merer, Smithsonian.\nGörseller kodla üretilmiş 3D animasyondur; gerçek görseller Wikimedia Commons'tan:\n- Djehutihotep II heykelinin taşınması, çizim: Percy E. Newberry (1895), kamu malı: https://commons.wikimedia.org/wiki/File:Transportation_of_statue_of_Djehutihotep_II.jpg\n- Piramit işçilerinin mezarları, fotoğraf: Ahmed Yousry Mahfouz, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Tombs_of_the_builders_of_the_pyramids.jpg\n- Büyük Piramit fotoğrafı, CC0: https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793885004).jpg\n Seslendirme yapay zekâ sesidir.",
     "tags": [
       "piramitler nasıl yapıldı",
       "piramit",
