@@ -42,3 +42,14 @@ Rampa teorileri "teori" diye etiketlenir; "sır çözüldü" denmez. Uzaylı/dev
 - https://blog.youtube/news-and-events/youtube-monetization-qualified-watch-hours-shorts-views/
 - https://quso.ai/research/youtube-shorts-length
 - https://www.searchenginejournal.com/youtube-explains-how-shorts-algorithm-works/494953/
+
+## Stil kararı: 3D mi anime mi? (ai-video-tarayici, 2 Ara 2026)
+| Stil | Kanıt | Not |
+|---|---|---|
+| Gerçekçi/yarı gerçekçi 3D | Zack D. Films 29,3 M; 24.09–21.10.2026 +800 B (vidIQ) | Shorts'ta doğrulanmış en büyük başarı; fotogerçekçi olursa "tarihi kayıt" yanılgısı |
+| Düz 2D (Kurzgesagt, OverSimplified, Simple History) | 25,6 M / 9,6 M / 5,12 M | Büyükleri uzun videoda; Shorts kanıtı zayıf |
+| Anime/Ghibli (AI) | Güvenilir rakam doğrulanamadı | AI aracı/illüstratör gerekir; Ghibli tartışması, "AI slop" algısı |
+| Hibrit 3D + 2D (low-poly) | Primal Space ~1,9 M (+180 B, Kas 2025–Tem 2026) | Tek kişiyle üretilebilir, düşük risk |
+| Toon/cel-shaded 3D | Örnek doğrulanamadı | Altyapımıza eklenebilir |
+**Öneri:** Yarı stilize 3D (toon/ramp gölge + ince kontur) + 2D kinetik bilgi grafikleri; fotogerçekçi değil.
+Kaynaklar: https://vidiq.com/youtube-stats/channel/@zackdfilms/ · https://www.speakrj.com/audit/report/UClZbmi9JzfnB2CEb0fG8iew/youtube · https://support.google.com/youtube/answer/14328491 · https://tr.euronews.com/2025/03/28/chatgptnin-viral-studio-ghibli-tarzi-goruntuleri-yasamin-kendisine-bir-hakaret
