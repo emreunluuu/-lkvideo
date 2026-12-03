@@ -1232,6 +1232,7 @@ function drawSubsB(t){const sc=D.scenes[sceneAt(t)];if(sc.noSubs)return;const ch
 
 /* ---------------- kare çizimi ---------------- */
 function sceneAt(t){let i=D.scenes.findIndex(s=>t>=s.start&&t<s.start+s.dur);if(i<0)i=D.scenes.length-1;return i}
+window.setClipFrame = async (url) => { if (!url) { window.__clipImg = null; return; } const im = new Image(); im.src = url; await im.decode(); window.__clipImg = im; };
 window.renderFrame = (fi, opt = {}) => {
   const t = opt.t ?? fi / FPS; const i = sceneAt(t), sc = D.scenes[i];
   const lt = t - sc.start, u = clamp01(lt / sc.dur);
@@ -1241,13 +1242,19 @@ window.renderFrame = (fi, opt = {}) => {
     if (d < TW) { const a = 1 - d / TW; if (D.scenes[k].trans === 'whip') whip = Math.max(whip, a); else zoom = Math.max(zoom, a); flash = Math.max(flash, Math.pow(a, 3) * (D.scenes[k].flash ?? .55)); } }
   if (t < .25 && D.style !== 'bilgi') flash = Math.max(flash, 1 - t / .25);           // açılış (döngülü videoda yok)
   if (t > D.total - .5) flash = Math.max(flash, 0);
-  draw3D(sc, t, lt, u, opt.thumb ? 0 : zoom, opt.thumb ? 0 : flash, opt.thumb ? 0 : whip);
+  // harici klip (Blender/ComfyUI karesi): 3D sahnenin yerine geçer, yazı/altyazı katmanları aynen kalır
+  const CL = sc.clip && window.__clipImg ? window.__clipImg : null;
+  if (!CL) draw3D(sc, t, lt, u, opt.thumb ? 0 : zoom, opt.thumb ? 0 : flash, opt.thumb ? 0 : whip);
+  const SRC = CL || glc, SW = CL ? CL.naturalWidth : GW, SH = CL ? CL.naturalHeight : GH;
   ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
   const HT = (D.style === 'dosya' || D.style === 'bilgi') && !opt.thumb ? hitsAt(t) : {sh:0, fl:0};
   ctx.save(); if (HT.sh > 0) ctx.translate(Math.sin(t*93)*HT.sh*W*.03, Math.cos(t*71)*HT.sh*W*.03);
   const SP = D.style === 'bilgi' && !opt.thumb ? splitNow(sc, lt) : 0;
-  if (SP > 0) { const top = H * .5 * SP, th = H - top, sh = Math.min(GH, GW * th / W), sy = (GH - sh) * .58; ctx.drawImage(glc, 0, sy, GW, sh, -4, top - 4, W + 8, th + 8); }
-  else ctx.drawImage(glc, -4, -4, W+8, H+8);
+  if (SP > 0) { const top = H * .5 * SP, th = H - top, sh = Math.min(SH, SW * th / W), sy = (SH - sh) * .58; ctx.drawImage(SRC, 0, sy, SW, sh, -4, top - 4, W + 8, th + 8); }
+  else ctx.drawImage(SRC, -4, -4, W+8, H+8);
+  if (CL && !opt.thumb) {  // klipte de sahne geçişi: flaş + zoom
+    if (zoom > 0) { ctx.globalAlpha = zoom * .5; const z = 1 + zoom * .08; ctx.drawImage(SRC, -W*(z-1)/2, -H*(z-1)/2, W*z, H*z); ctx.globalAlpha = 1; }
+    if (flash > 0) { ctx.fillStyle = `rgba(255,250,240,${Math.min(1, flash)})`; ctx.fillRect(0, 0, W, H); } }
   ctx.textAlign = 'left';
   if (D.style === 'bilgi' && !opt.thumb) {
     drawDosya(sc, lt); ctx.restore(); drawSubsB(t);

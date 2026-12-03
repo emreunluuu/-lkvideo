@@ -31,6 +31,7 @@ python3 pipeline/build.py videos/istanbul-gizemi/script.json --format horizontal
 | `pipeline/audio.py` | Sentezlenmiş ses tasarımı: makam tabanlı atmosfer, telli çalgı, ritim, whoosh, impact, riser, shimmer, ducking |
 | `pipeline/render.py` | Headless Chrome ile kare yakalama → ffmpeg |
 | `videos/<id>/script.json` | Video senaryosu |
+| `local/` | Yerel GPU: Windows kurulum betiği, Blender sahneleri (`docs/YEREL-GPU-KURULUM.md`) |
 
 ## Senaryo formatı (`script.json`)
 

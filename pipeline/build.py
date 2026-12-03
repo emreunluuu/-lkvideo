@@ -139,6 +139,12 @@ def main():
                     el["img"] = f"data:{mt};base64," + base64.b64encode(ip.read_bytes()).decode()
                 else:
                     print(f"  UYARI: görsel yok: {el['img']}"); el.pop("img")
+        if scd.get("clip"):                    # harici klip (Blender/ComfyUI): yoksa 3D sahneye düşer
+            cp = (script_dir / scd["clip"]).resolve()
+            if cp.exists():
+                scd["clip"] = str(cp)
+            else:
+                print(f"  NOT: klip yok, 3D sahne kullanılıyor: {scd['clip']}"); scd.pop("clip")
         scenes.append({**scd, "start": round(t, 3), "dur": dur})
         t += dur
     total = round(t, 3)

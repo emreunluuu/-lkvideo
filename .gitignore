@@ -5,3 +5,6 @@ client_secret*.json
 token*.json
 __pycache__/
 node_modules/
+
+# Blender/ComfyUI çıktıları (büyük; yerelde üretilir)
+videos/*/clips/

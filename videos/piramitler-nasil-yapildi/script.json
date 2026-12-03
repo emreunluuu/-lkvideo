@@ -70,7 +70,8 @@
           "shake": 0.35
         }
       ],
-      "narration": "İki milyon üç yüz bin taş. Vinç yok, demir alet yok. Peki bu piramit nasıl yapıldı?"
+      "narration": "İki milyon üç yüz bin taş. Vinç yok, demir alet yok. Peki bu piramit nasıl yapıldı?",
+      "clip": "clips/giza"
     },
     {
       "kind": "pyr_build",
@@ -144,7 +145,8 @@
           "shake": 0.2
         }
       ],
-      "narration": "Yaklaşık yirmi yılda bittiği düşünülüyor. Kabaca hesaplarsak, bu her gün üç yüzden fazla taş demek. On saatlik bir iş gününde, neredeyse her iki dakikada bir dev blok."
+      "narration": "Yaklaşık yirmi yılda bittiği düşünülüyor. Kabaca hesaplarsak, bu her gün üç yüzden fazla taş demek. On saatlik bir iş gününde, neredeyse her iki dakikada bir dev blok.",
+      "clip": "clips/insa"
     },
     {
       "kind": "nile",
@@ -192,7 +194,8 @@
           "sfx": "paper"
         }
       ],
-      "narration": "En kaliteli beyaz kaplama taşları, Nil'in karşı yakasındaki Tura'dan teknelerle geldi. Bunu iki bin on üçte bulunan, dört bin beş yüz yıllık bir günlükten biliyoruz: Merer'in papirüsü."
+      "narration": "En kaliteli beyaz kaplama taşları, Nil'in karşı yakasındaki Tura'dan teknelerle geldi. Bunu iki bin on üçte bulunan, dört bin beş yüz yıllık bir günlükten biliyoruz: Merer'in papirüsü.",
+      "clip": "clips/nil"
     },
     {
       "kind": "sledge",
@@ -272,7 +275,8 @@
           "sfx": "tick"
         }
       ],
-      "narration": "Dev taşları kızaklarla çektiler. İpucu, kızağın önündeki kumu ıslatmaktı. Deneylere göre doğru miktarda ıslatılan kum, gereken çekme kuvvetini yaklaşık yarıya indiriyor."
+      "narration": "Dev taşları kızaklarla çektiler. İpucu, kızağın önündeki kumu ıslatmaktı. Deneylere göre doğru miktarda ıslatılan kum, gereken çekme kuvvetini yaklaşık yarıya indiriyor.",
+      "clip": "clips/kizak"
     },
     {
       "kind": "ramp_xray",
@@ -329,7 +333,8 @@
           "flash": 0.3
         }
       ],
-      "narration": "Peki taşlar yüz kırk altı metreye nasıl çıktı? Düz bir rampa mı, piramidi saran bir rampa mı, yoksa içine gizlenmiş bir rampa mı? Bu hâlâ tartışılıyor."
+      "narration": "Peki taşlar yüz kırk altı metreye nasıl çıktı? Düz bir rampa mı, piramidi saran bir rampa mı, yoksa içine gizlenmiş bir rampa mı? Bu hâlâ tartışılıyor.",
+      "clip": "clips/rampa"
     },
     {
       "kind": "village",
@@ -378,7 +383,8 @@
           "sfx": "impact"
         }
       ],
-      "narration": "Ve sanılanın aksine, piramitleri köleler yapmadı. Ekmek ve bira tayınıyla beslenen, çoğu dönüşümlü çalışan binlerce işçi yaptı. Mezarları piramitlerin yakınında bulundu."
+      "narration": "Ve sanılanın aksine, piramitleri köleler yapmadı. Ekmek ve bira tayınıyla beslenen, çoğu dönüşümlü çalışan binlerce işçi yaptı. Mezarları piramitlerin yakınında bulundu.",
+      "clip": "clips/koy.mp4"
     },
     {
       "kind": "giza_dawn",
@@ -414,7 +420,8 @@
           "sfx": "tick"
         }
       ],
-      "narration": "Ama son taşın nasıl konduğunu hâlâ kesin bilmiyoruz. Sence nasıl? Bir: dış rampa. İki: iç rampa. Yorumlara yaz."
+      "narration": "Ama son taşın nasıl konduğunu hâlâ kesin bilmiyoruz. Sence nasıl? Bir: dış rampa. İki: iç rampa. Yorumlara yaz.",
+      "clip": "clips/son"
     }
   ],
   "meta": {
