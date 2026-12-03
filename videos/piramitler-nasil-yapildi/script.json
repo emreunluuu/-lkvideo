@@ -1,0 +1,448 @@
+{
+  "id": "piramitler-nasil-yapildi",
+  "title": "Piramitler Nasıl Yapıldı?",
+  "format": "vertical",
+  "style": "bilgi",
+  "font": "Anton",
+  "toon": 0.85,
+  "seed": 2560,
+  "accent": "#F2C14E",
+  "accent2": "#2EC4B6",
+  "grade": {
+    "tint": "#fff4e6",
+    "lift": "#0b1220",
+    "grain": 0.03,
+    "vignette": 0.5,
+    "bloom": 0.7,
+    "ink": 0.8
+  },
+  "music": {
+    "scale": "nihavent",
+    "root": 110.0,
+    "tempo": 92,
+    "mood": "epik"
+  },
+  "voice": {
+    "provider": "files",
+    "tempo": 1.0
+  },
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.25,
+    "firstLead": 0.0
+  },
+  "thumbText": [
+    "Piramitler",
+    "NASIL YAPILDI?"
+  ],
+  "scenes": [
+    {
+      "kind": "giza_dawn",
+      "cam": "hero",
+      "ov": [
+        {
+          "type": "b_counter",
+          "to": 2300000,
+          "t": 0.0,
+          "dur": 1.15,
+          "y": 0.28,
+          "note": "tahmini",
+          "sub": "taş blok"
+        },
+        {
+          "type": "b_line",
+          "text": "vinç yok · demir alet yok",
+          "tu": 0.5,
+          "y": 0.385,
+          "size": 0.042
+        }
+      ],
+      "hits": [
+        {
+          "t": 0.0,
+          "sfx": "impact",
+          "shake": 0.6,
+          "flash": 0.35
+        },
+        {
+          "t": 1.15,
+          "sfx": "impact",
+          "shake": 0.35
+        }
+      ],
+      "narration": "İki milyon üç yüz bin taş. Vinç yok, demir alet yok. Peki bu piramit nasıl yapıldı?"
+    },
+    {
+      "kind": "pyr_build",
+      "cam": "orbit",
+      "trans": "whip",
+      "ov": [
+        {
+          "type": "b_kicker",
+          "text": "kaba hesap",
+          "tu": 0.02
+        },
+        {
+          "type": "b_big",
+          "text": "20 yıl",
+          "accent": "20",
+          "tu": 0.04,
+          "outU": 0.3,
+          "y": 0.28,
+          "size": 0.16
+        },
+        {
+          "type": "b_line",
+          "text": "2.300.000 taş ÷ 7.300 gün",
+          "accent": "÷",
+          "tu": 0.3,
+          "outU": 0.62,
+          "y": 0.205,
+          "size": 0.044
+        },
+        {
+          "type": "b_counter",
+          "from": 0,
+          "to": 315,
+          "tu": 0.32,
+          "outU": 0.62,
+          "dur": 0.9,
+          "y": 0.3,
+          "sub": "taş / gün"
+        },
+        {
+          "type": "b_line",
+          "text": "10 saat = 600 dakika",
+          "accent": "600",
+          "tu": 0.62,
+          "y": 0.205,
+          "size": 0.044
+        },
+        {
+          "type": "b_big",
+          "text": "yaklaşık 2 dakikada 1 blok",
+          "accent": "2 dakikada",
+          "tu": 0.66,
+          "y": 0.29,
+          "size": 0.085
+        },
+        {
+          "type": "b_clock",
+          "tu": 0.66,
+          "y": 0.4,
+          "x": 0.2
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "u": 0.62,
+          "sfx": "tick",
+          "shake": 0.2
+        }
+      ],
+      "narration": "Yaklaşık yirmi yılda bittiği düşünülüyor. Kabaca hesaplarsak, bu her gün üç yüzden fazla taş demek. On saatlik bir iş gününde, neredeyse her iki dakikada bir dev blok."
+    },
+    {
+      "kind": "nile",
+      "cam": "dolly",
+      "ov": [
+        {
+          "type": "b_kicker",
+          "text": "Tura'dan Gize'ye",
+          "tu": 0.02
+        },
+        {
+          "type": "b_kicker",
+          "text": "kanıt · 2013 · Wadi el-Cerf",
+          "tu": 0.55,
+          "y": 0.2,
+          "bg": "#F2C14E"
+        },
+        {
+          "type": "b_big",
+          "text": "4500 yıllık günlük",
+          "accent": "4500",
+          "tu": 0.55,
+          "y": 0.29,
+          "size": 0.1
+        },
+        {
+          "type": "b_line",
+          "text": "Merer'in papirüsü",
+          "accent": "Merer",
+          "tu": 0.78,
+          "y": 0.345,
+          "size": 0.042
+        },
+        {
+          "type": "b_bubble",
+          "text": "Papirüs: kâğıt",
+          "tu": 0.82,
+          "y": 0.4,
+          "size": 0.036
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.5,
+          "sfx": "paper"
+        }
+      ],
+      "narration": "En kaliteli beyaz kaplama taşları, Nil'in karşı yakasındaki Tura'dan teknelerle geldi. Bunu iki bin on üçte bulunan, dört bin beş yüz yıllık bir günlükten biliyoruz: Merer'in papirüsü."
+    },
+    {
+      "kind": "sledge",
+      "cam": "track",
+      "trans": "whip",
+      "ov": [
+        {
+          "type": "b_split",
+          "fill": true,
+          "img": "img/djehutihotep_belge.jpg",
+          "tag": "gerçek belge · mezar resmi · MÖ 19. yüzyıl",
+          "caption": "Dev heykel kızakla taşınıyor",
+          "capSize": 0.05,
+          "credit": "Djehutihotep mezarı, çizim: Percy E. Newberry, 1895 · kamu malı (Wikimedia Commons)",
+          "tu": 0.1,
+          "outU": 0.58,
+          "notes": [
+            {
+              "x": 0.26,
+              "y": 0.42,
+              "text": "dev heykel",
+              "lx": 0.24,
+              "ly": 0.33
+            },
+            {
+              "x": 0.33,
+              "y": 0.88,
+              "text": "kızak",
+              "lx": 0.2,
+              "ly": 0.78
+            },
+            {
+              "x": 0.575,
+              "y": 0.71,
+              "text": "kuma su döken işçi",
+              "lx": 0.56,
+              "ly": 0.55
+            },
+            {
+              "x": 0.84,
+              "y": 0.56,
+              "text": "ip çeken işçiler",
+              "lx": 0.78,
+              "ly": 0.42
+            }
+          ]
+        },
+        {
+          "type": "b_kicker",
+          "text": "ıslak kum",
+          "tu": 0.02,
+          "outU": 0.14
+        },
+        {
+          "type": "b_counter",
+          "from": 0,
+          "to": 50,
+          "prefix": "%",
+          "tu": 0.62,
+          "dur": 0.9,
+          "y": 0.29,
+          "note": "deney · 2014 · yaklaşık",
+          "sub": "daha az çekme kuvveti"
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.02,
+          "sfx": "scrape"
+        },
+        {
+          "u": 0.35,
+          "sfx": "splash"
+        },
+        {
+          "u": 0.6,
+          "sfx": "tick"
+        }
+      ],
+      "narration": "Dev taşları kızaklarla çektiler. İpucu, kızağın önündeki kumu ıslatmaktı. Deneylere göre doğru miktarda ıslatılan kum, gereken çekme kuvvetini yaklaşık yarıya indiriyor."
+    },
+    {
+      "kind": "ramp_xray",
+      "cam": "orbit",
+      "phU": [
+        0.47,
+        0.68
+      ],
+      "ov": [
+        {
+          "type": "b_scale",
+          "tu": 0.0,
+          "outU": 0.3,
+          "y": 0.53
+        },
+        {
+          "type": "b_tags",
+          "y": 0.16,
+          "items": [
+            {
+              "text": "teori 1 · düz rampa",
+              "tu": 0.32
+            },
+            {
+              "text": "teori 2 · saran rampa",
+              "tu": 0.47
+            },
+            {
+              "text": "teori 3 · iç rampa",
+              "tu": 0.68
+            }
+          ]
+        },
+        {
+          "type": "b_kicker",
+          "text": "hâlâ tartışılıyor",
+          "tu": 0.88,
+          "y": 0.33,
+          "bg": "#F2C14E"
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.32,
+          "sfx": "whoosh"
+        },
+        {
+          "u": 0.47,
+          "sfx": "whoosh"
+        },
+        {
+          "u": 0.68,
+          "sfx": "whoosh",
+          "flash": 0.3
+        }
+      ],
+      "narration": "Peki taşlar yüz kırk altı metreye nasıl çıktı? Düz bir rampa mı, piramidi saran bir rampa mı, yoksa içine gizlenmiş bir rampa mı? Bu hâlâ tartışılıyor."
+    },
+    {
+      "kind": "village",
+      "cam": "crane",
+      "trans": "whip",
+      "ov": [
+        {
+          "type": "b_big",
+          "text": "köle değil",
+          "accent": "değil",
+          "tu": 0.03,
+          "outU": 0.5,
+          "y": 0.27,
+          "size": 0.15
+        },
+        {
+          "type": "b_line",
+          "text": "ekmek + bira tayını",
+          "accent": "ekmek + bira",
+          "tu": 0.18,
+          "outU": 0.5,
+          "y": 0.355,
+          "size": 0.044
+        },
+        {
+          "type": "b_bubble",
+          "text": "Bira tayını: işçiye her gün verilen bira payı.",
+          "tu": 0.24,
+          "outU": 0.5,
+          "y": 0.42,
+          "size": 0.032
+        },
+        {
+          "type": "b_split",
+          "img": "img/tombs.jpg",
+          "tag": "işçi mezarları · Gize",
+          "caption": "Piramit işçilerinin mezarları",
+          "credit": "Fotoğraf: Ahmed Yousry Mahfouz, CC BY-SA 4.0 (Wikimedia Commons)",
+          "tu": 0.52,
+          "outU": 1.2
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.03,
+          "sfx": "impact"
+        }
+      ],
+      "narration": "Ve sanılanın aksine, piramitleri köleler yapmadı. Ekmek ve bira tayınıyla beslenen, çoğu dönüşümlü çalışan binlerce işçi yaptı. Mezarları piramitlerin yakınında bulundu."
+    },
+    {
+      "kind": "giza_dawn",
+      "cam": "heroEnd",
+      "ov": [
+        {
+          "type": "b_split",
+          "img": "img/giza.jpg",
+          "tag": "bugün · Gize",
+          "caption": "Büyük Piramit",
+          "credit": "Fotoğraf: Wikimedia Commons, CC0 (kamu malı)",
+          "tu": 0.0,
+          "outU": 0.42,
+          "fill": true
+        },
+        {
+          "type": "b_kicker",
+          "text": "sence nasıl?",
+          "tu": 0.48,
+          "y": 0.2
+        },
+        {
+          "type": "b_choice",
+          "a": "dış rampa",
+          "b": "iç rampa",
+          "tu": 0.52,
+          "y": 0.38
+        }
+      ],
+      "hits": [
+        {
+          "u": 0.5,
+          "sfx": "tick"
+        }
+      ],
+      "narration": "Ama son taşın nasıl konduğunu hâlâ kesin bilmiyoruz. Sence nasıl? Bir: dış rampa. İki: iç rampa. Yorumlara yaz."
+    }
+  ],
+  "meta": {
+    "youtube_title": "Piramitler Nasıl Yapıldı? 2,3 Milyon Taşın Sırrı 🔺",
+    "description": "Piramitler nasıl yapıldı? Büyük Gize Piramidi'nin 2,3 milyon taşı, Merer'in papirüsü, ıslak kum hilesi ve rampa teorileri 50 saniyede.\n\nSence son taş nasıl kondu? 1: dış rampa, 2: iç rampa. Yorumlara yaz!\n\nKaynaklar: Britannica (Great Pyramid of Giza), Amsterdam Üniversitesi 2014 ıslak kum çalışması (Physical Review Letters), Diary of Merer, Smithsonian.\nGörseller kodla üretilmiş 3D animasyondur; gerçek görseller Wikimedia Commons'tan:\n- Djehutihotep II heykelinin taşınması, çizim: Percy E. Newberry (1895), kamu malı: https://commons.wikimedia.org/wiki/File:Transportation_of_statue_of_Djehutihotep_II.jpg\n- Piramit işçilerinin mezarları, fotoğraf: Ahmed Yousry Mahfouz, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Tombs_of_the_builders_of_the_pyramids.jpg\n- Büyük Piramit fotoğrafı, CC0: https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793885004).jpg\n Seslendirme yapay zekâ sesidir.",
+    "tags": [
+      "piramitler nasıl yapıldı",
+      "piramit",
+      "gize",
+      "keops",
+      "antik mısır",
+      "tarih",
+      "bilgi"
+    ],
+    "hashtags": [
+      "#piramitler",
+      "#antikmısır",
+      "#tarih",
+      "#bilgi"
+    ]
+  },
+  "sources": [
+    "https://www.britannica.com/place/Great-Pyramid-of-Giza",
+    "https://en.wikipedia.org/wiki/Diary_of_Merer",
+    "https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html",
+    "https://www.smithsonianmag.com/science-nature/monumental-shift-160227897/",
+    "https://www.nbcnews.com/id/wbna34794254",
+    "https://istanbul.ktb.gov.tr/EN-307578/galata-kulesi.html"
+  ],
+  "quality": "high"
+}
