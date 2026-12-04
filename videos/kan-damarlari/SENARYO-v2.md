@@ -5,8 +5,8 @@
 3 YAYILMA: Sonra bu sayı, bütün damarların uzunluğu diye dünyaya yayıldı.
 4 GERÇEK RAKAM: Yeni tahminlere göre kılcal damarlarımız dokuz bin ile on dokuz bin kilometre arasında.
 5 UÇ UCA (1): Peki bunu uç uca eklesek? Dünya'nın çevresini ancak yarıya kadar dolaşır.
-6 UÇ UCA (2): Ya da Dünya'nın tam ortasından geçen bir tünel düşün: bu damar, gezegeni bir uçtan öbür uca delip geçecek kadar uzun.
-7 UÇ UCA (3): Ay'a ulaşabilir mi? Hayır. Ay'a giden yolun yirmide birini bile tamamlayamaz.
+6 UÇ UCA (2): En uzun tahmine göre ise Dünya'nın tam ortasından açılan bir tünelden geçip öbür taraftan çıkacak kadar uzun.
+7 UÇ UCA (3): Peki Ay'a ulaşır mı? Hayır. Ay yolunun yüzde beşini bile geçemez.
 8 KAPANIŞ: Peki sen hangi rakamı biliyordun? Bir: iki buçuk tur. İki: yarım tur. Yorumlara yaz.
 
 Görsel notları:
