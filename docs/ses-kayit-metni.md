@@ -1,6 +1,6 @@
 # Profesyonel Ses Klonu — Okuma Metni
 
-Toplam ~40 dakika. Her **Kayıt** bölümü ayrı bir dosya olsun (10–15 dk).
+Okuma süresi ~25 dakika (+ serbest anlatım). Her **Kayıt** bölümü ayrı bir dosya olsun.
 
 **Okurken:**
 - Videolardaki gibi oku: sakin, derin, belgesel anlatıcısı. Acele etme.
@@ -12,7 +12,7 @@ Toplam ~40 dakika. Her **Kayıt** bölümü ayrı bir dosya olsun (10–15 dk).
 
 ---
 
-## Kayıt 1 — İstanbul (~10 dk)
+## Kayıt 1 — İstanbul
 
 Bir şehir düşün. İki kıtanın tam ortasında duruyor. Üç imparatorluğa başkentlik yapmış. Ve her köşesinde hâlâ çözülmemiş bir sır saklıyor. Bu şehrin adı İstanbul.
 
@@ -42,7 +42,7 @@ Peki sen İstanbul'un hangi sırrını daha önce duymuştun? Yorumlara yaz.
 
 ---
 
-## Kayıt 2 — Anadolu'nun Derinlikleri (~10 dk)
+## Kayıt 2 — Anadolu'nun Derinlikleri
 
 On iki bin yıl önce, dünyada henüz yazı yoktu. Tekerlek icat edilmemişti. İnsanlar tarım yapmayı bile yeni yeni öğreniyordu. Ama Anadolu'da, bir tepenin üzerinde, biri devasa taşları oyarak bir tapınak inşa ediyordu.
 
@@ -76,7 +76,7 @@ Sence Anadolu'nun en büyük gizemi hangisi?
 
 ---
 
-## Kayıt 3 — Dünyanın Büyük Sırları (~10 dk)
+## Kayıt 3 — Dünyanın Büyük Sırları
 
 Gize Platosu'nda, çölün ortasında, dört bin beş yüz yıldır ayakta duran bir yapı var. Keops Piramidi. Yapıldığında yaklaşık 146 metre yüksekliğindeydi. Ve yaklaşık dört bin yıl boyunca, insan eliyle yapılmış en yüksek yapı olarak kaldı.
 
@@ -110,7 +110,7 @@ Sence evrenin en büyük sırrı ne? Yorumlarda konuşalım.
 
 ---
 
-## Kayıt 4 — Sayılar, Tarihler, Duygular (~10 dk)
+## Kayıt 4 — Sayılar, Tarihler, Duygular
 
 *Bu bölüm klonun sayıları, tarihleri ve farklı tonları öğrenmesi için. Her cümleyi ayrı ve net oku.*
 
@@ -212,7 +212,7 @@ Arkeolog, jeolog, astrofizikçi, mimar, tarihçi, kâşif.
 
 ---
 
-## Kayıt 5 — Uzun Anlatım (~10 dk)
+## Kayıt 5 — Uzun Anlatım
 
 *Bu bölüm uzun ve akıcı anlatım için. Bir belgesel çekiyormuş gibi oku.*
 
@@ -246,7 +246,7 @@ Bu hikâye, bize şunu hatırlatıyor: Bazen başarı, hedefe ulaşmak değil, h
 
 ---
 
-## Kayıt 6 — Kısa Video Tarzı (~10 dk)
+## Kayıt 6 — Kısa Video Tarzı
 
 *Bu bölüm Shorts/Reels temposu için. Biraz daha enerjik ama yine derin ses.*
 
@@ -314,7 +314,7 @@ Sence? Yorumlara yaz.
 
 ---
 
-## Kayıt 7 — Serbest Anlatım (~5 dk)
+## Kayıt 7 — Serbest Anlatım
 
 *Metne bakmadan, kendi cümlelerinle anlat. Doğal konuşma sesini de öğrenmesi için önemli. Konu önerileri:*
 
