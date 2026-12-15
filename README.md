@@ -9,8 +9,12 @@ videoları üretir. Kurallar: [CLAUDE.md](CLAUDE.md).
 pip install -r requirements.txt          # numpy, scipy, playwright
 python3 -m playwright install chromium   # Chrome kuruluysa gerekmez
 
-# Seslendirme için (isteğe bağlı; yoksa video sessiz anlatımla üretilir)
-export GOOGLE_TTS_API_KEY=...            # asla depoya yazma
+# Seslendirme (isteğe bağlı; yoksa video sessiz anlatımla üretilir)
+# 1) Kendi sesin (ElevenLabs klon) — öncelikli
+export ELEVENLABS_API_KEY=...            # bulut oturumunda proxy ekler; asla depoya yazma
+python3 pipeline/elevenlabs.py samples/*.mp3 --name "Kanal Sesi"   # bir kez: config/voice.json yazılır
+# 2) Yedek: Google TTS
+export GOOGLE_TTS_API_KEY=...
 
 python3 pipeline/build.py videos/istanbul-gizemi/script.json            # tam video
 python3 pipeline/build.py videos/istanbul-gizemi/script.json --stills   # 15 sn'de kontrol kareleri
@@ -27,7 +31,9 @@ python3 pipeline/build.py videos/istanbul-gizemi/script.json --format horizontal
 |---|---|
 | `engine/render.html` | Bağımlılıksız WebGL2 3D motoru, sahne kütüphanesi, motion graphics ve altyazı katmanı |
 | `pipeline/build.py` | Senaryo → seslendirme → zaman çizelgesi → render → miks → çıktı |
-| `pipeline/tts.py` | Google Cloud Text-to-Speech (REST) |
+| `pipeline/tts.py` | Seslendirme seçici: ElevenLabs klon ses, yoksa Google TTS |
+| `pipeline/elevenlabs.py` | ElevenLabs ses klonlama + klon sesle seslendirme |
+| `config/voice.json` | Klonlanmış sesin `voice_id`'si ve ayarları (gizli değil) |
 | `pipeline/audio.py` | Sentezlenmiş ses tasarımı: makam tabanlı atmosfer, telli çalgı, ritim, whoosh, impact, riser, shimmer, ducking |
 | `pipeline/render.py` | Headless Chrome ile kare yakalama → ffmpeg |
 | `videos/<id>/script.json` | Video senaryosu |

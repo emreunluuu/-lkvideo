@@ -1,18 +1,27 @@
-"""Google Cloud Text-to-Speech (REST, ek paket gerekmez).
+"""Seslendirme: öncelik klonlanmış ses (ElevenLabs), yoksa Google Cloud TTS (REST).
 
-Anahtar GOOGLE_TTS_API_KEY ortam değişkeninden okunur. Anahtar yoksa ya da
+ElevenLabs için config/voice.json'da voice_id olmalı (bkz. pipeline/elevenlabs.py).
+Google anahtarı GOOGLE_TTS_API_KEY ortam değişkeninden okunur. Anahtar yoksa ya da
 ağ erişimi yoksa None döner; pipeline sessiz anlatımla (tahmini sürelerle)
 devam eder.
 """
 import base64, json, os, urllib.request, urllib.error, wave
 from pathlib import Path
+import elevenlabs
 
 API = "https://texttospeech.googleapis.com/v1/text:synthesize?key={key}"
 VOICES = "https://texttospeech.googleapis.com/v1/voices?languageCode=tr-TR&key={key}"
 
 
+def provider():
+    """'elevenlabs' (klonlanmış ses), 'google' ya da None."""
+    if elevenlabs.available():
+        return "elevenlabs"
+    return "google" if os.environ.get("GOOGLE_TTS_API_KEY") else None
+
+
 def available():
-    return bool(os.environ.get("GOOGLE_TTS_API_KEY"))
+    return provider() is not None
 
 
 def list_voices():
@@ -23,6 +32,8 @@ def list_voices():
 
 def synthesize(text, out_wav, voice):
     """text -> 48 kHz mono WAV. Başarılıysa süreyi (sn) döndürür, değilse None."""
+    if provider() == "elevenlabs":
+        return elevenlabs.synthesize(text, out_wav, voice.get("elevenlabs", {}))
     key = os.environ.get("GOOGLE_TTS_API_KEY")
     if not key:
         return None

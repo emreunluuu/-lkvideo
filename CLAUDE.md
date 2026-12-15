@@ -28,12 +28,14 @@ Bu dosyadaki kurallar her oturumda geçerlidir.
 ## 3. Dil, seslendirme ve altyazı
 
 - Dil: Türkçe.
-- Seslendirme: **Google Cloud Text-to-Speech**, **erkek, derin ses**.
-  - Varsayılan: `tr-TR-Wavenet-E` (erkek). Daha doğal bir erkek sesi varsa
-    (ör. Chirp3-HD), API'nin `voices.list` çıktısından kontrol edip onu kullan.
-  - Konuşma hızı ~0.95, perde −2 (gizem/belgesel tonu).
-  - API anahtarı ortam değişkeninden okunur: `GOOGLE_TTS_API_KEY`. Anahtarı asla
-    koda veya depoya yazma.
+- Seslendirme: **kullanıcının kendi sesi**, ElevenLabs Instant Voice Clone ile.
+  - Klon sesin `voice_id`'si ve ayarları `config/voice.json`'da; model
+    `eleven_multilingual_v2`, hız ~0.95.
+  - Ses örnekleri `samples/` klasörüne konur ve depoya commit edilmez.
+  - Anahtar: `ELEVENLABS_API_KEY` (bulut oturumunda proxy `xi-api-key` olarak ekler).
+    Anahtarı asla koda veya depoya yazma.
+  - Yedek: klon ses yoksa Google Cloud TTS (`tr-TR-Wavenet-E`, erkek, derin;
+    hız 0.95, perde −2; anahtar `GOOGLE_TTS_API_KEY`).
 - Altyazı: videoya gömülü (kelime kelime vurgulu, 2–4 kelimelik parçalar) ve
   ayrıca `.srt` dosyası olarak (YouTube'a yüklemek için).
 

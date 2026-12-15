@@ -72,8 +72,10 @@ def main():
     (out / "voice").mkdir(parents=True, exist_ok=True)
 
     # 1) Seslendirme ve zaman çizelgesi
-    use_tts = tts.available() and not a.stills
-    print("Seslendirme:", "Google TTS (" + S["voice"]["name"] + ")" if use_tts else "YOK (tahmini süre, sessiz anlatım)")
+    prov = None if a.stills else tts.provider()
+    use_tts = prov is not None
+    print("Seslendirme:", {"elevenlabs": "ElevenLabs klon ses", "google": "Google TTS (" + S["voice"]["name"] + ")",
+                           None: "YOK (tahmini süre, sessiz anlatım)"}[prov])
     t, scenes, words, voice_clips = 0.0, [], [], []
     for i, sc in enumerate(S["scenes"]):
         lead = FIRST_LEAD if i == 0 else LEAD
@@ -123,13 +125,13 @@ def main():
     # 6) Altyazı + yayın bilgileri
     (out / f"{S['id']}.srt").write_text(srt(chs), encoding="utf-8")
     meta = dict(S.get("meta", {}))
-    meta.update({"format": fmt, "duration_sec": total, "voice": "google-tts" if voice_clips else "yok",
+    meta.update({"format": fmt, "duration_sec": total, "voice": (prov or "yok") if voice_clips else "yok",
                  "approved": False, "sources": S.get("sources", []),
                  "synthetic_content_disclosure": True})
     (out / "yayin.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Hazır:", final)
     if not voice_clips:
-        print("NOT: Seslendirme yok. GOOGLE_TTS_API_KEY ekleyip aynı komutu tekrar çalıştır.")
+        print("NOT: Seslendirme yok. ElevenLabs klon sesi (config/voice.json) ya da GOOGLE_TTS_API_KEY ekleyip tekrar çalıştır.")
 
 
 if __name__ == "__main__":
