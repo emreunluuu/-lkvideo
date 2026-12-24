@@ -4,6 +4,15 @@ Bu depo; Instagram Reels, TikTok, YouTube Shorts ve YouTube uzun videoları içi
 Türkçe, merak uyandıran, 3D animasyonlu videoları otomatik üreten sistemdir.
 Bu dosyadaki kurallar her oturumda geçerlidir.
 
+## 0. Kanal
+
+- Tek kanal: **Yapay Bilgin** — https://www.youtube.com/@yapaybilgin
+  (kanal ID: UCAHOTfIjJkMvy1GDfxSIbDA). Tüm videolar bu kanal için üretilir.
+- Herkese açık istatistik: `https://www.youtube.com/feeds/videos.xml?channel_id=UCAHOTfIjJkMvy1GDfxSIbDA`
+  (son 15 video: tarih, izlenme, beğeni).
+- "Muamma" / "İhbar" / "Gizli Arşiv – Dosya" serisi bırakıldı; eski dallardaki
+  bu içerikleri referans alma, devam ettirme.
+
 ## 1. Video türleri ve sıklık
 
 | Tür | Format | Süre | Sıklık |
