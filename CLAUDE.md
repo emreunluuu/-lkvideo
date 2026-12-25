@@ -10,6 +10,8 @@ Bu dosyadaki kurallar her oturumda geçerlidir.
   (kanal ID: UCAHOTfIjJkMvy1GDfxSIbDA). Tüm videolar bu kanal için üretilir.
 - Herkese açık istatistik: `https://www.youtube.com/feeds/videos.xml?channel_id=UCAHOTfIjJkMvy1GDfxSIbDA`
   (son 15 video: tarih, izlenme, beğeni).
+- Instagram: https://www.instagram.com/yapay_bilgin (giriş yapmadan veri alınamıyor; istatistik için
+  kullanıcıdan Profesyonel panel ekran görüntüsü istenir).
 - "Muamma" / "İhbar" / "Gizli Arşiv – Dosya" serisi bırakıldı; eski dallardaki
   bu içerikleri referans alma, devam ettirme.
 - **Niş: Osmanlı ve tarih, rakamlarla** — maaş, maliyet, hazine, saray hayatı ve sırları;
