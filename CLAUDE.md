@@ -1,7 +1,7 @@
 # Otomatik Video Üretim Sistemi — Proje Kuralları
 
 Bu depo; Instagram Reels, TikTok, YouTube Shorts ve YouTube uzun videoları için
-Türkçe, merak uyandıran, 3D animasyonlu videoları otomatik üreten sistemdir.
+Türkçe, merak uyandıran, sinematik canlandırmalı videoları otomatik üreten sistemdir.
 Bu dosyadaki kurallar her oturumda geçerlidir.
 
 ## 0. Kanal
@@ -12,22 +12,30 @@ Bu dosyadaki kurallar her oturumda geçerlidir.
   (son 15 video: tarih, izlenme, beğeni).
 - "Muamma" / "İhbar" / "Gizli Arşiv – Dosya" serisi bırakıldı; eski dallardaki
   bu içerikleri referans alma, devam ettirme.
+- **Niş: Osmanlı ve tarih, rakamlarla** — maaş, maliyet, hazine, saray hayatı ve sırları;
+  tanınan isimler (Fatih, Kanuni, Pargalı, Hürrem…). Bilim/uzay/sağlık şimdilik üretilmez.
+  Dayanak: `research/2026-12-25-kanal-analizi.md` (Osmanlı Short'ları ~2 kat izlendi).
 
 ## 1. Video türleri ve sıklık
 
 | Tür | Format | Süre | Sıklık |
 |---|---|---|---|
-| Kısa (Shorts / Reels / TikTok) | Dikey 1080x1920, 30 fps | ~60 sn (55–65 sn) | Günde 1 |
-| Uzun (YouTube) | Yatay 1920x1080, 30 fps | 8–10 dk | Haftada 3 |
+| Kısa (Shorts / Reels / TikTok) | Dikey 1080x1920, 30 fps | 25–45 sn | Günde 1 |
+| Uzun (YouTube) | Yatay 1920x1080, 30 fps | 12–15 dk | Haftada 1 |
 
-- Haftalık toplam: 7 short + 3 uzun video (8–10 dk).
-- Uzun videolar en az 8 dk olmalı (video ortası reklam için).
+- Haftalık toplam: 7 short + 1 uzun video (12–15 dk).
+- Uzun videolar en az 8 dk olmalı (video ortası reklam); hedef 12–15 dk (izlenme saati).
+- Konu kümesi: her uzun video, aynı konudan 3–4 Short ile beslenir; uzun video en güçlü
+  Short'a "ilgili video" olarak bağlanır.
+- Short cevabı kendi içinde verir; "cevabı uzun videoda" diye yarım bırakılmaz.
 - Uzun videodan ayrıca 3–4 kısa video kesilebilir; ama her kısa video kendi
   başına anlamlı bir hikâye ve kendi giriş kancası olmalı.
 
 ## 2. Görsel kalite
 
-- 3D animasyon, profesyonel motion graphics kalitesi.
+- Varsayılan stil: gerçekçi, sinematik canlandırma (karanlık zemin, mum/pencere ışığı,
+  derinlik). Toon/low-poly 3D kullanılmaz (Aralık 2026'da en zayıf sonuçlar).
+- İlk kare kapak işlevi görür: büyük rakam veya iddia, en fazla 5–6 kelime.
 - Sinematik kamera hareketleri (dolly, orbit, crane), sis, ışık, derinlik.
 - Kinetik tipografi: başlık girişleri, bilgi etiketleri (yıl, sayı, yer),
   sahne geçişlerinde whip/flash/zoom geçişleri.
@@ -37,7 +45,8 @@ Bu dosyadaki kurallar her oturumda geçerlidir.
 ## 3. Dil, seslendirme ve altyazı
 
 - Dil: Türkçe.
-- Seslendirme: **Google Cloud Text-to-Speech**, **erkek, derin ses**.
+- Seslendirme: kullanıcının kendi ses klonu (ElevenLabs). Yedek: **Google Cloud
+  Text-to-Speech**, **erkek, derin ses**.
   - Varsayılan: `tr-TR-Wavenet-E` (erkek). Daha doğal bir erkek sesi varsa
     (ör. Chirp3-HD), API'nin `voices.list` çıktısından kontrol edip onu kullan.
   - Konuşma hızı ~0.95, perde −2 (gizem/belgesel tonu).
@@ -69,7 +78,7 @@ videoya az farklılık gösteren içerikleri para kazanmaya kapatır. Bu yüzden
 - Yanıltıcı clickbait, korkutucu/rahatsız edici içerik, telifli görsel, müzik
   veya marka kullanılmaz.
 - YouTube'a yüklerken "değiştirilmiş veya sentetik içerik" beyanı gerekiyorsa
-  işaretlenir.
+  işaretlenir; gerçekçi yapay zekâ canlandırması (tarihî kişi yüzü dahil) varsa her zaman.
 
 ## 6. Merak uyandırma kuralları
 
@@ -77,6 +86,10 @@ videoya az farklılık gösteren içerikleri para kazanmaya kapatır. Bu yüzden
 - Her 5–8 saniyede yeni bir bilgi veya görsel değişim.
 - Kapanışta izleyiciye soru sor ("Sence…? Yorumlara yaz.").
 - Başlık ve açıklama Türkçe arama alışkanlıklarına göre yazılır; 3–5 hashtag.
+- Başlık: soru + isim/rakam (ör. "Pargalı İbrahim Ayda Kaç Asgari Ücret Kazanıyordu?");
+  başlığa `#shorts` yazılmaz.
+- Kapanış sorusu iki seçenekli olur ("1 mi, 2 mi? Yoruma yaz."); ilk saatte gelen
+  yorumlara cevap verilir.
 
 ## 7. Yayınlama: onaydan sonra otomatik
 
@@ -91,8 +104,8 @@ videoya az farklılık gösteren içerikleri para kazanmaya kapatır. Bu yüzden
 
 ## 8. Konu sırası
 
-- Konular `topics.txt` dosyasından sırayla alınır.
-- İlk video: **İstanbul'un gizemi ve güzellikleri**.
+- Konular `topics.txt` dosyasından sırayla alınır; her konu üretimden önce
+  `bilgi-dogrulayici` ile doğrulanır.
 
 ## 9. Araştırma ajanları (`.claude/agents/`)
 
